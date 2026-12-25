@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.95%",
     "time": 2265,
-    "timeDay": 1656,
-    "timeWeek": 2514,
-    "timeMonth": 2265,
-    "timeYear": 2293,
+    "timeDay": 2463,
+    "timeWeek": 2521,
+    "timeMonth": 2270,
+    "timeYear": 2295,
     "dailyMinutesDown": {
       "2026-09-04": 268
     }
@@ -25,18 +25,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.migrainecluster.com.ico",
     "slug": "migrainecluster-com",
     "status": "down",
-    "uptime": "57.48%",
+    "uptime": "57.44%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 79,
-    "timeDay": 58,
-    "timeWeek": 79,
+    "timeDay": 78,
+    "timeWeek": 78,
     "timeMonth": 77,
     "timeYear": 79,
     "dailyMinutesDown": {
-      "2026-12-24": 349,
+      "2026-12-25": 340,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -399,8 +400,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   },
   {
@@ -409,18 +409,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/headache_m.one-page.co.kr.ico",
     "slug": "headache-m-one-page-co-kr",
     "status": "down",
-    "uptime": "55.31%",
+    "uptime": "55.26%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 1112,
-    "timeDay": 787,
-    "timeWeek": 714,
-    "timeMonth": 586,
-    "timeYear": 964,
+    "time": 1110,
+    "timeDay": 322,
+    "timeWeek": 673,
+    "timeMonth": 573,
+    "timeYear": 958,
     "dailyMinutesDown": {
-      "2026-12-24": 349,
+      "2026-12-25": 340,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -783,8 +784,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   }
 ]
